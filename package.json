@@ -1,7 +1,10 @@
 {
   "name": "your-game-project",
-  "version": "1.0.1",
+  "version": "1.0.0",
   "description": "Game project with standard-version setup",
+  "devDependencies": {
+    "standard-version": "^9.5.0"
+  },
   "scripts": {
     "release": "standard-version"
   },
@@ -43,8 +46,5 @@
     "commitUrlFormat": "https://github.com/Zeph1rr/testRepo/commit/{{hash}}",
     "compareUrlFormat": "https://github.com/Zeph1rr/testRepo/compare/{{previousTag}}...{{currentTag}}",
     "issueUrlFormat": "https://github.com/Zeph1rr/testRepo/issues/{{id}}"
-  },
-  "dependencies": {
-    "standard-version": "^9.5.0"
   }
 }
