@@ -1,0 +1,50 @@
+{
+  "name": "your-game-project",
+  "version": "1.0.0",
+  "description": "Game project with standard-version setup",
+  "scripts": {
+    "release": "standard-version"
+  },
+  "standard-version": {
+    "types": [
+      {
+        "type": "feat",
+        "section": "✨ Features"
+      },
+      {
+        "type": "fix",
+        "section": "🐛 Bug Fixes"
+      },
+      {
+        "type": "docs",
+        "section": "📝 Documentation"
+      },
+      {
+        "type": "style",
+        "section": "💄 Styles"
+      },
+      {
+        "type": "refactor",
+        "section": "♻️ Code Refactoring"
+      },
+      {
+        "type": "perf",
+        "section": "⚡ Performance Improvements"
+      },
+      {
+        "type": "test",
+        "section": "✅ Tests"
+      },
+      {
+        "type": "chore",
+        "section": "🔧 Chores"
+      }
+    ],
+    "commitUrlFormat": "https://github.com/Zeph1rr/testRepo/commit/{{hash}}",
+    "compareUrlFormat": "https://github.com/Zeph1rr/testRepo/compare/{{previousTag}}...{{currentTag}}",
+    "issueUrlFormat": "https://github.com/Zeph1rr/testRepo/issues/{{id}}"
+  },
+  "dependencies": {
+    "standard-version": "^9.5.0"
+  }
+}
