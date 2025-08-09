@@ -1,6 +1,6 @@
 {
   "name": "your-game-project",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Game project with standard-version setup",
   "devDependencies": {
     "standard-version": "^9.5.0"
